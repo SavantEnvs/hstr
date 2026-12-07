@@ -1,0 +1,11 @@
+project: savantenvs/hstr
+target: hstr-tui
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/hstr-tui/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/hstr-tui @@
+    libfuzzer: false
+    timeout: 5

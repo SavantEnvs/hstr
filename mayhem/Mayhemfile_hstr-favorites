@@ -1,0 +1,11 @@
+project: savantenvs/hstr
+target: hstr-favorites
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/hstr-favorites/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/hstr-favorites @@
+    libfuzzer: false
+    timeout: 5

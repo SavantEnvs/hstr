@@ -1,0 +1,11 @@
+project: savantenvs/hstr
+target: hstr-zsh-history
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/hstr-zsh-history/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/hstr-zsh-history @@
+    libfuzzer: false
+    timeout: 5

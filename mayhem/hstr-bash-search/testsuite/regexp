@@ -1,0 +1,10 @@
+^g.*s$
+#1700000000
+ls -la
+#1700000001
+git status
+cd /tmp
+git log --oneline
+ls -la
+make -j8
+Grep Foo bar.txt

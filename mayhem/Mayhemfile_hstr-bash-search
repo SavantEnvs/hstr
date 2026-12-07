@@ -1,0 +1,11 @@
+project: savantenvs/hstr
+target: hstr-bash-search
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/hstr-bash-search/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/hstr-bash-search @@
+    libfuzzer: false
+    timeout: 5
